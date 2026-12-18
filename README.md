@@ -6,6 +6,7 @@
 ![Lucide Icons](https://img.shields.io/badge/Lucide_Icons-Latest-F56565?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
+( website AURA Store)[https://aurastore-rabahdeveloper.netlify.app/]
 **AURA Store** est un prototype de boutique e-commerce complet et ultra-épuré, inspiré des codes visuels et ergonomiques de l'**Apple Store**. Conçu comme projet de portfolio, il met l'accent sur la clarté de l'interface (UI/UX), la gestion d'état dynamique et la personnalisation produit en temps réel.
 
 > **Démo en ligne :** *[Ajoute ici ton lien Vercel / Netlify]*
@@ -121,6 +122,8 @@ Le processus de commande est entièrement simulé côté client (aucun débit r�
 **Ton Nom**
 - Portfolio : rabahdeveloper
 - GitHub : [@rabahdeveloper](https://github.com/rabahdeveloper)
+- Demo : [aurastore](https://aurastore-rabahdeveloper.netlify.app/)
+  
 
 ---
 
