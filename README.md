@@ -119,9 +119,8 @@ Le processus de commande est entièrement simulé côté client (aucun débit r�
 ## 👤 Auteur
 
 **Ton Nom**
-- Portfolio : *[ton-site.com]*
-- GitHub : [@ton-pseudo](https://github.com/ton-pseudo)
-- LinkedIn : *[lien vers ton profil LinkedIn]*
+- Portfolio : rabahdevelopper
+- GitHub : [@rabahdevelopper](https://github.com/rabahdevelopper)
 
 ---
 
